@@ -10,9 +10,9 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dipeshpatel6566" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://leetcode.com/YOUR_LEETCODE_USERNAME" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
-  <a href="YOUR_RESUME_LINK"><img src="https://img.shields.io/badge/Resume-2F81F7?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"></a>
+  <a href="mailto:pateldipesh26451@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://leetcode.com/Dipesh6566" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+  <a href="https://acrobat.adobe.com/id/urn:aaid:sc:AP:d2cb44b2-8da2-430e-8e52-c7afba3f55a9"><img src="https://img.shields.io/badge/Resume-2F81F7?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"></a>
 </p>
 
 ---
@@ -31,7 +31,7 @@ I'm a final-year Computer Science student who builds full-stack web apps with th
 
 ## 📌 Featured Projects
 
-### 🧾 [Shop Inventory & Billing System](https://github.com/Dipesh6566/YOUR_REPO_NAME) · [🔗 Live Demo](YOUR_VERCEL_LINK)
+### 🧾 [Shop Inventory & Billing System](https://github.com/Dipesh6566/Shop-Billing)) · [🔗 Live Demo](https://shop-billing-flame.vercel.app)
 A full-stack inventory and billing app for small shops, with an admin dashboard.
 
 - 🔑 **JWT authentication** with **role-based access control** (admin / staff)
@@ -149,7 +149,7 @@ A machine learning model that classifies emails as spam or not spam.
 </p>
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
+  <img src="https://leetcard.jacoblin.cool/Dipesh6566?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
 </p>
 
 ---
@@ -158,7 +158,7 @@ A machine learning model that classifies emails as spam or not spam.
 
 I'm looking for a **Software Development or MERN Full-Stack internship** where I can contribute to real projects and learn from experienced engineers.
 
-📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/dipeshpatel6566) · [Email](mailto:YOUR_EMAIL@gmail.com)
+📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/dipeshpatel6566) · [Email](mailto:pateldipesh26451@gmail.com)
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Dipesh6566&label=Profile%20views&color=2f81f7&style=flat" alt="Profile views" />
