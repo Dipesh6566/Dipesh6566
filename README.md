@@ -31,7 +31,7 @@ I'm a final-year Computer Science student who builds full-stack web apps with th
 
 ## 📌 Featured Projects
 
-### 🧾 [Shop Inventory & Billing System](https://github.com/Dipesh6566/Shop-Billing)) · [🔗 Live Demo](https://shop-billing-flame.vercel.app)
+### 🧾 [Shop Inventory & Billing System](https://github.com/Dipesh6566/Shop-Billing) · [🔗 Live Demo](https://shop-billing-flame.vercel.app)
 A full-stack inventory and billing app for small shops, with an admin dashboard.
 
 - 🔑 **JWT authentication** with **role-based access control** (admin / staff)
